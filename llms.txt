@@ -1,0 +1,37 @@
+# PourCLT
+
+> Charlotte's local guide to craft breweries, taprooms, wine bars, beer gardens and bottle shops: South End, LoSo, NoDa, Plaza Midwood, Uptown, Dilworth, SouthPark, Ballantyne and Lake Norman.
+
+PourCLT is a local guide to breweries, taprooms, bars and venues in Charlotte, published by Uptown AI. Hours, tap lists and event schedules change, so confirm with the venue.
+
+Email: hello@uptownai.com. Phone: (704) 332-2862 (listings and sponsorships).
+Last updated: 2026-12-26
+
+## Service area
+
+- Charlotte
+
+## Start here
+
+- [Charlotte's Local Guide to Craft Breweries, Taprooms, Wine Bars & Bottle Shops](https://pourclt.com/): Charlotte's local guide to craft breweries, taprooms, wine bars, beer gardens and bottle shops: South End, LoSo, NoDa, Plaza Midwood, Uptown, Dilworth, SouthPark, Ballantyne and Lake Norman.
+
+## Events and nightlife
+
+- [Charlotte Events and Venue Guide](https://pourclt.com/charlotte-events-and-venue-guide): Annual Charlotte events, game nights and private taproom planning.
+- [Charlotte Neighborhood Nightlife Guide](https://pourclt.com/charlotte-nightlife-guide): South End, NoDa, Plaza Midwood, uptown and more, with what each does best.
+
+## Guides and neighborhoods
+
+- [Ballantyne, Matthews, Pineville & Lake Norman Breweries & Taprooms](https://pourclt.com/lake-norman-ballantyne): Ballantyne, Matthews, Pineville and Lake Norman breweries and taprooms, from OMB Ballantyne to downtown Matthews beer bars and Cornelius and Huntersville taprooms.
+- [NoDa, Optimist Park & Plaza Midwood Craft Beer, Taprooms & Wine Bars](https://pourclt.com/noda-plaza-midwood): NoDa, Optimist Park and Plaza Midwood craft beer: Birdsong, Heist, Resident Culture, Pilot, Burial and more, plus Plaza Midwood wine bars.
+- [South End & LoSo Breweries, Taprooms & Wine Bars](https://pourclt.com/south-end): South End Charlotte breweries and taprooms along the Rail Trail and South Tryon Street, plus LoSo patios, dog-friendly stops and South End wine bars.
+- [Uptown, Dilworth & SouthPark Taprooms, Rooftops & Wine Bars](https://pourclt.com/uptown-dilworth): Uptown Charlotte taprooms and rooftop bars, Dilworth wine bars, Wesley Heights breweries and SouthPark and LoSo patios, all in one local guide.
+
+## Contact and listings
+
+- [Contact PourCLT & Add or Update a Venue Listing](https://pourclt.com/contact): Contact PourCLT to add or update a Charlotte brewery, taproom, wine bar or bottle shop listing, report a change, or ask a question.
+- [Sponsor & Feature Your Taproom on PourCLT](https://pourclt.com/sponsor): Featured taproom listings and sponsorships on PourCLT for Charlotte breweries, taprooms, wine bars, bottle shops, distributors and local businesses.
+
+## Optional
+
+- [Full text of the site](https://pourclt.com/llms-full.txt): every page in one plain-text file
